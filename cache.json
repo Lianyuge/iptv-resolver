@@ -5,59 +5,59 @@
   ],
   [
     "http://74.91.26.218:82/live/cctv10hd.m3u8",
-    "http://63.141.239.226:81/live/cctv10md.m3u8?tm=1797985857&key=ced6ebc5f48082fea19102e701a4704a"
+    "http://63.141.239.226:81/live/cctv10md.m3u8?tm=1798071879&key=6029737eb2fb157ba94a8699c410901d"
   ],
   [
     "http://74.91.26.218:82/live/cctv11hd.m3u8",
-    "http://63.141.239.226:81/live/cctv11md.m3u8?tm=1797985857&key=4d82ead0b205c9463f80d1011a4fdb3a"
+    "http://63.141.239.226:81/live/cctv11md.m3u8?tm=1798071879&key=f9171b1be87ee792b03bcec7efcf02d2"
   ],
   [
     "http://74.91.26.218:82/live/cctv12hd.m3u8",
-    "http://74.91.26.218:81/live/cctv12md.m3u8?tm=1797985857&key=c22c724092e587cc29f4e66632a11e10"
+    "http://74.91.26.218:81/live/cctv12md.m3u8?tm=1798071879&key=b7baedc37cbf0fe524aeff932ad50a9e"
   ],
   [
     "http://74.91.26.218:82/live/cctv13hd.m3u8",
-    "http://107.150.55.138:88/applive/102.m3u8?u=172.169.238.39&t=1797985858&k=ef2e08366d60c118309d4058d75b0723&a=zjstream2"
+    "http://107.150.50.82:81/live/cctv13.m3u8?tm=1798071879&key=d3044cb220a34ab7550bb88e02e0dec3"
   ],
   [
     "http://74.91.26.218:82/live/cctv14hd.m3u8",
-    "http://107.150.50.82:81/live/cctv14.m3u8?tm=1797985857&key=8ff5230fec30ef004669a07e597f5367"
+    "http://107.150.50.82:81/live/cctv14.m3u8?tm=1798071879&key=04775acb5a80a382198700c036cb90c0"
   ],
   [
     "http://74.91.26.218:82/live/cctv15hd.m3u8",
-    "http://107.150.50.82:81/live/cctv15.m3u8?tm=1797985857&key=273c7e841a6f0b67617a46e0c7270323"
+    "http://107.150.50.82:81/live/cctv15.m3u8?tm=1798071879&key=f2721355b76bb7f0daa71d64371c061d"
   ],
   [
     "http://74.91.26.218:82/live/cctv17hd.m3u8",
-    "http://107.150.50.82:81/live/cctv17.m3u8?tm=1797985857&key=72eedc74cc47ee2642ca07813300ad1e"
+    "http://107.150.50.82:81/live/cctv17.m3u8?tm=1798071879&key=ab5ab470cafa50a65412bb5bab5038d1"
   ],
   [
     "http://74.91.26.218:82/live/cctv1hd.m3u8",
-    "http://192.187.123.50:81/live/cctv1.m3u8?tm=1797985857&key=50d9359b724724e221de5fde05ad57df"
+    "http://63.141.239.226:81/live/cctv1md.m3u8?tm=1798071878&key=a2e1da14f88502eb364d499e6d5e6951"
   ],
   [
     "http://74.91.26.218:82/live/cctv2hd.m3u8",
-    "http://107.150.50.82:81/live/cctv2.m3u8?tm=1797985857&key=b14ce337c41dc35cc3d7fec01aff7803"
+    "http://63.141.239.226:81/live/cctv2md.m3u8?tm=1798071878&key=525de2f20535d97d9cb42444eea597d4"
   ],
   [
     "http://74.91.26.218:82/live/cctv3hd.m3u8",
-    "http://107.150.50.82:81/live/cctv3.m3u8?tm=1797985857&key=4422321ddd5de56a551ea17069c566bc"
+    "http://63.141.239.226:81/live/cctv3md.m3u8?tm=1798071878&key=f704223512de99779caf814848e6e6d0"
   ],
   [
     "http://74.91.26.218:82/live/cctv4hd.m3u8",
-    "http://107.150.50.82:81/live/cctv4.m3u8?tm=1797985857&key=cb9dacbe8d9e6b0270de436b70c8c805"
+    "http://63.141.239.226:81/live/cctv4md.m3u8?tm=1798071878&key=6e504c6dd2304d13a67c91a268887824"
   ],
   [
     "http://74.91.26.218:82/live/cctv7hd.m3u8",
-    "http://63.141.239.226:81/live/cctv7md.m3u8?tm=1797985857&key=2648512c2319e45d2090718b8222df46"
+    "http://63.141.239.226:81/live/cctv7md.m3u8?tm=1798071878&key=4834e4ea822100310208ca65b4150578"
   ],
   [
     "http://74.91.26.218:82/live/cctv8hd.m3u8",
-    "http://107.150.50.82:81/live/cctv8.m3u8?tm=1797985857&key=d83bfbe1d447942cb3c6adf67ed14569"
+    "http://63.141.239.226:81/live/cctv8md.m3u8?tm=1798071878&key=ac957e1833c356c5d01b201a48dd0744"
   ],
   [
     "http://74.91.26.218:82/live/cctv9hd.m3u8",
-    "http://74.91.26.218:81/live/cctv9md.m3u8?tm=1797985857&key=6da56a91c74129d382060ff3876abc56"
+    "http://74.91.26.218:81/live/cctv9md.m3u8?tm=1798071878&key=ce32916292af395105eaacd6459744b2"
   ],
   [
     "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
@@ -65,7 +65,7 @@
   ],
   [
     "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
-    "https://live.zohi.tv/video/s10001-fztv-3/index.m3u8"
+    "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8"
   ],
   [
     "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
