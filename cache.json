@@ -1,63 +1,63 @@
 [
   [
     "http://69.30.245.50/live/cctv6.m3u8",
-    "http://204.12.241.18:82/live/cctv6md.m3u8?jsbt=1798766721&jsbk=31bc6c72308f6379e0e00e3d131f394d&from=zbdq11"
+    "http://204.12.241.18:82/live/cctv6md.m3u8?jsbt=1798852429&jsbk=34c4a8321cae8caf6682b053f325541b&from=zbdq11"
   ],
   [
     "http://74.91.26.218:82/live/cctv10hd.m3u8",
-    "http://63.141.239.226:81/live/cctv10md.m3u8?tm=1798766721&key=d6269ed150cc43e7c7020aeaafe9f312"
+    "http://63.141.239.226:81/live/cctv10md.m3u8?tm=1798852430&key=66cb19c65ae5831c89652e07dff75ea2"
   ],
   [
     "http://74.91.26.218:82/live/cctv11hd.m3u8",
-    "http://63.141.239.226:81/live/cctv11md.m3u8?tm=1798766721&key=8b7efd7f2fe5235b8f08bcea39876e5f"
+    "http://63.141.239.226:81/live/cctv11md.m3u8?tm=1798852430&key=743547959ad53ccf241127eb5b41d740"
   ],
   [
     "http://74.91.26.218:82/live/cctv12hd.m3u8",
-    "http://74.91.26.218:81/live/cctv12md.m3u8?tm=1798766721&key=d2a10e346d90cf4ec64408d2fd6a39d6"
+    "http://74.91.26.218:81/live/cctv12md.m3u8?tm=1798852430&key=4f86366baa7a722cb4b4c58644392ea9"
   ],
   [
     "http://74.91.26.218:82/live/cctv13hd.m3u8",
-    "http://192.187.123.50:81/live/cctv13.m3u8?tm=1798766721&key=9c755e20c8bc4fe9029733c7282fb3e0"
+    "http://192.187.123.50:81/live/cctv13.m3u8?tm=1798852430&key=6a218eca6e89ede05ab09bfe7bf98bde"
   ],
   [
     "http://74.91.26.218:82/live/cctv14hd.m3u8",
-    "http://107.150.50.82:81/live/cctv14.m3u8?tm=1798766721&key=2f29a7d68a620c39fbd1d11f2d3ed1a2"
+    "http://107.150.50.82:81/live/cctv14.m3u8?tm=1798852430&key=d0c6762a9a1ab98f1bf9fb90bb4d273a"
   ],
   [
     "http://74.91.26.218:82/live/cctv15hd.m3u8",
-    "http://107.150.50.82:81/live/cctv15.m3u8?tm=1798766721&key=e254e7e30670095d15a0566e17511c37"
+    "http://107.150.50.82:81/live/cctv15.m3u8?tm=1798852430&key=fe684195ecc3953d8e71b6f4cafd764f"
   ],
   [
     "http://74.91.26.218:82/live/cctv17hd.m3u8",
-    "http://107.150.50.82:81/live/cctv17.m3u8?tm=1798766721&key=46acde8315227a05f65f489af0564467"
+    "http://107.150.50.82:81/live/cctv17.m3u8?tm=1798852430&key=15676600f76b91b8d2c784af609ecc6c"
   ],
   [
     "http://74.91.26.218:82/live/cctv1hd.m3u8",
-    "http://192.187.123.50:81/live/cctv1.m3u8?tm=1798766721&key=b85cd8c4ed10951b56294e677f8539ef"
+    "http://192.187.123.50:81/live/cctv1.m3u8?tm=1798852429&key=df54e02a12454489187a121bc3b50603"
   ],
   [
     "http://74.91.26.218:82/live/cctv2hd.m3u8",
-    "http://63.141.239.226:81/live/cctv2md.m3u8?tm=1798766721&key=af2a7314ce9bc3718cbcaef2f177b678"
+    "http://192.187.115.106:81/live/cctv2md.m3u8?tm=1798852429&key=0eac173b560a75987b574eab9de71459"
   ],
   [
     "http://74.91.26.218:82/live/cctv3hd.m3u8",
-    "http://63.141.239.226:81/live/cctv3md.m3u8?tm=1798766721&key=c4e735b3672955fb5e07f479287a6724"
+    "http://63.141.239.226:81/live/cctv3md.m3u8?tm=1798852429&key=5928ff0f311ed24abf48f92f67114ec9"
   ],
   [
     "http://74.91.26.218:82/live/cctv4hd.m3u8",
-    "http://63.141.239.226:81/live/cctv4md.m3u8?tm=1798766721&key=640abd907f8f037274ca023341d3b7a7"
+    "http://192.187.115.106:81/live/cctv4md.m3u8?tm=1798852429&key=0718440ed077e50a7d6704be61713782"
   ],
   [
     "http://74.91.26.218:82/live/cctv7hd.m3u8",
-    "http://63.141.239.226:81/live/cctv7md.m3u8?tm=1798766721&key=7e96f50d003ef027a2121cb4bae16aab"
+    "http://192.187.115.106:81/live/cctv7md.m3u8?tm=1798852429&key=cecdb5451a3656c17e54668efe222399"
   ],
   [
     "http://74.91.26.218:82/live/cctv8hd.m3u8",
-    "http://63.141.239.226:81/live/cctv8md.m3u8?tm=1798766721&key=cb05a27a4b4665535da876b68961aa57"
+    "http://192.187.115.106:81/live/cctv8md.m3u8?tm=1798852429&key=5879e983db5700a0192d6715e4d9960a"
   ],
   [
     "http://74.91.26.218:82/live/cctv9hd.m3u8",
-    "http://74.91.26.218:81/live/cctv9md.m3u8?tm=1798766721&key=e832b5680404029affa5a06d7ad5638c"
+    "http://74.91.26.218:81/live/cctv9md.m3u8?tm=1798852429&key=d618d77b8340e65b682d2cd1ea8787e4"
   ],
   [
     "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
@@ -65,7 +65,7 @@
   ],
   [
     "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
-    "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8"
+    "https://live.zohi.tv/video/s10001-fztv-3/index.m3u8"
   ],
   [
     "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
